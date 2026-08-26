@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "updatedAt": "2026-08-25T22:30:00-03:00",
+  "latest": {
+    "version": "alpha-0.4",
+    "title": "Geral v4 — interface, alvos e habilidades",
+    "summary": "HUD responsivo, minimapa atrás das interfaces, seleção por TAB e habilidades liberadas pelo nível do Pokémon.",
+    "status": "public-test",
+    "highlights": [
+      "Interface adaptada para telas pequenas, médias, grandes e TVs",
+      "TAB seleciona inimigos; ESC limpa o alvo, o ataque e a barra de vida",
+      "Minimapa fixo atrás das UIs, com posição, tamanho, cadeado e tecla M",
+      "Skills em ícones com nível/bloqueio e Ultimate maior com brilho"
+    ]
+  }
+}
