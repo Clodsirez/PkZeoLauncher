@@ -1,5 +1,17 @@
 # Pokémon Zeo — Novidades
 
+# Pokémon Zeo Alpha 0.4.1 — Correções de teste
+
+- Efeitos das habilidades da Eevee mais lentos e centralizados no sprite do Pokémon.
+- Swift viaja do centro do Pokémon até o alvo; Disarming Voice agora exibe o efeito corretamente.
+- Selecionar um alvo não inicia mais ataque automático; o ataque comum depende do comando do jogador.
+- `Ctrl + clique esquerdo` corrigido após trocar de Pokémon e área de clique adaptada ao tamanho de cada forma.
+- Menu do próprio Pokémon ganhou os atalhos `Evolução` e `Box Pokémon`.
+- Box, painel de alvo, minimapa e customização ficaram menores e responsivos.
+- Arrasto das interfaces corrigido para não saltar nem ficar preso no canto da tela.
+- Run Away mantém somente o aumento de velocidade, sem efeito visual no mundo.
+- Pacote do cliente não inclui configurações privadas do servidor.
+
 ## Alpha 0.4 — Geral v4 — 25/08/2026
 
 - Interface responsiva para monitores pequenos, médios, grandes e TVs.
